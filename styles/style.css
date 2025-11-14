@@ -1,0 +1,488 @@
+/* =========================================
+   GLOBAL
+========================================= */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================================
+   BARRA SUPERIOR / HEADER
+========================================= */
+.barra-superior {
+  align-items: center;
+  background-color: rgba(216, 13, 13, 0.866);
+  color: white;
+  display: flex;
+  font-family: sans-serif;
+  justify-content: space-between;
+  padding: 2px 30px;
+}
+
+.logo {
+  font-family: "Lovers Quarrel", cursive;
+  font-size: 40px;
+}
+
+.menu a {
+  color: white;
+  font-weight: bold;
+  margin-left: 5px;
+  text-decoration: none;
+}
+
+/* =========================================
+   HERO / IMAGEN PRINCIPAL
+========================================= */
+.imagen {
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  width: 100vw;
+}
+
+.imagen img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.principal {
+  color: white;
+  left: 5%;
+  position: absolute;
+  top: 20%;
+}
+
+.principal p {
+  color: rgba(195, 28, 28, 0.9);
+  font-family: "Lovers Quarrel", cursive;
+  font-size: 150px;
+  margin: 0;
+}
+
+.subtitulo p {
+  color: black;
+  font-family: "Lovers Quarrel", cursive;
+  font-size: 60px;
+  margin: 0;
+}
+
+.botones {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.boton-rojo {
+  background-color: #ff7b7b;
+  border: black;
+  border-radius: 5px;
+  color: black;
+  font-size: 20px;
+  padding: 20px 30px;
+  text-decoration: none;
+}
+
+.boton-transparente {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid black;
+  border-radius: 5px;
+  color: black;
+  font-size: 20px;
+  padding: 20px 30px;
+  text-decoration: none;
+}
+
+/* =========================================
+   SECCIÓN "CONÓCENOS"
+========================================= */
+.Conocenos {
+  color: #2e4033;
+  padding: 40px 60px;
+}
+
+.Conocenos h3 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.contenido {
+  align-items: center;
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.contenido-izquierda {
+  font-size: 22px;
+  max-width: 50%;
+}
+
+.contenido-izquierda div {
+  align-items: center;
+  display: flex;
+  margin-bottom: 12px;
+}
+
+.contenido-izquierda img {
+  margin-right: 10px;
+}
+
+.fotoscabaña img {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  height: auto;
+  max-width: 600px;
+  width: 100%;
+}
+
+/* =========================================
+   SLIDER DE IMÁGENES
+========================================= */
+.slider {
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  height: 500px;
+  margin: 40px auto;
+  overflow: hidden;
+  position: relative;
+  width: 800px;
+}
+
+.slide {
+  animation: fade 10s infinite;
+  background-position: center;
+  background-size: cover;
+  inset: 0;
+  opacity: 0;
+  position: absolute;
+}
+
+.slide:nth-child(1) {
+  background-image: url("../public/1.png");
+  animation-delay: 0s;
+}
+
+.slide:nth-child(2) {
+  background-image: url("../public/2.png");
+  animation-delay: 2s;
+}
+
+.slide:nth-child(3) {
+  background-image: url("../public/3.png");
+  animation-delay: 4s;
+}
+
+.slide:nth-child(4) {
+  background-image: url("../public/4.png");
+  animation-delay: 6s;
+}
+
+.slide:nth-child(5) {
+  background-image: url("../public/5.png");
+  animation-delay: 8s;
+}
+
+.slide:nth-child(6) {
+  background-image: url("../public/6.png");
+  animation-delay: 10s;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 1;
+  }
+  38% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* =========================================
+   UBICACIÓN
+========================================= */
+.Ubicacion {
+  color: #2e4033;
+  font-size: 22px;
+  padding: 20px 60px;
+}
+
+.Ubicacion h1 {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 30px;
+}
+
+.contenedor {
+  display: flex;
+  gap: 220px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.mapa {
+  height: 300px;
+  width: 500px;
+}
+
+.mapa iframe {
+  border-radius: 20px;
+  height: 270px;
+  width: 400px;
+}
+
+.tarjeta {
+  border: 1px solid black;
+  border-radius: 40px;
+  padding: 30px 40px;
+  width: 550px;
+}
+
+.tarjeta p {
+  font-size: 22px;
+  line-height: 1.8;
+  margin: 0;
+  text-align: center;
+}
+
+.tarjeta p.subtitulo {
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.tarjeta ul {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+  padding-left: 15px;
+  text-align: center;
+}
+
+/* =========================================
+   CABAÑAS
+========================================= */
+.cabanas {
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  padding: 20px;
+}
+
+.cabanas h1 {
+  color: #cf2626;
+  font-size: 35px;
+  text-align: center;
+}
+
+/* --- CARDS --- */
+.container-principal {
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+}
+
+.cabaña {
+  background: white;
+  border: 1px solid #c62828;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 380px;
+}
+
+.cabaña:hover {
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+  z-index: 10;
+}
+
+.cardHeader {
+  display: flex;
+  overflow-x: scroll;
+}
+
+.cardHeader img {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+.main {
+  padding: 15px;
+}
+
+.main h2 {
+  margin: 3px;
+}
+
+.main p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  font-size: 15px;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.item {
+  align-items: center;
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.item img {
+  height: 18px;
+  width: 18px;
+}
+
+.CardFooter {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.CardFooter a {
+  border: 1px solid #c62828;
+  border-radius: 6px;
+  color: #000;
+  font-size: 0.85rem;
+  padding: 12px 16px;
+  text-decoration: none;
+}
+
+.CardFooter a:last-child {
+  background: #c62828;
+  color: black;
+}
+
+/* =========================================
+   FORMULARIO CONSULTAS
+========================================= */
+.consultas {
+  border: 1px solid black;
+  border-radius: 45px;
+  margin: 60px;
+  padding: 40px 40px;
+}
+
+.consultas h1 {
+  color: #c62828;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.consultas form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  width: 50%;
+}
+
+.campo label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.campo input,
+.campo textarea {
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-size: 16px;
+  padding: 12px;
+  text-align: center;
+}
+
+.campo.mensaje {
+  max-width: 100%;
+}
+
+.consultas button {
+  background-color: #1b2b1f;
+  border-radius: 8px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+  padding: 30px 30px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.seccion-contacto {
+  align-items: center;
+  background-color: #a53838;
+  color: white;
+  display: flex;
+  font-family: "Georgia", serif;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.columna-izquierda {
+  margin-right: 40px;
+  text-align: center;
+}
+
+.logo_abajo {
+  height: auto;
+  margin-bottom: 10px;
+  width: 120px;
+}
+
+.marca {
+  color: white;
+  font-family: "Lovers Quarrel", cursive;
+  font-size: 120px;
+  margin: 0;
+}
+
+.divisor {
+  background-color: white;
+  height: 300px;
+  margin: 0 40px;
+  width: 2px;
+}
+
+.columna-derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 80px;
+}
+
+.columna-derecha h2 {
+  font-size: 25px;
+  text-align: right;
+}
+
+.info {
+  align-items: center;
+  display: flex;
+  font-size: 20px;
+  gap: 50px;
+}

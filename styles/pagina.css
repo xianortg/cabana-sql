@@ -1,0 +1,179 @@
+/* -------------------------------------------------------------------------- */
+/*  BODY                                                                      */
+/* -------------------------------------------------------------------------- */
+
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+  font-family: sans-serif;
+}
+
+img {
+  display: block;
+  margin-bottom: 0;
+}
+
+/* -------------------------------------------------------------------------- */
+/* TOP BAR                                                                    */
+/* -------------------------------------------------------------------------- */
+
+.barra-superior {
+  background-color: rgba(216, 13, 13, 0.866);
+  color: white;
+  padding: 2px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: "Lovers Quarrel", cursive;
+  font-size: 40px;
+  display: flex;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+/* -------------------------------------------------------------------------- */
+/* GALERÍA                                                                    */
+/* -------------------------------------------------------------------------- */
+
+.galeria {
+  padding: 20px 60px;
+  background-color: #f2f2f2;
+}
+
+.galeria h1 {
+  text-align: left;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.galeria-contenido {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Main (big) picture */
+.foto-principal {
+  flex: 1 1 50%;
+}
+
+.foto-principal img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Grid of small images */
+.fotos-secundarias {
+  flex: 1 1 45%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.fotos-secundarias img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* CABINIA DESCRIPTION SECTION                                                  */
+/* -------------------------------------------------------------------------- */
+
+.descripcion-cabania {
+  background-color: #f2f2f2;
+  padding: 50px;
+  padding-top: 0;
+  line-height: 25px;
+}
+
+.descripcion-cabania h2 {
+  font-size: 30px;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.descripcion-cabania h3 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.descripcion-cabania p {
+  font-size: 1rem;
+  color: #000;
+  font-weight: 500;
+}
+
+.descripcion-cabania ul {
+  padding-left: 20px;
+  font-size: 1rem;
+  color: #222;
+  margin-top: 10px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* FOOTER                                                                     */
+/* -------------------------------------------------------------------------- */
+
+.seccion-contacto {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #a53838;
+  padding: 20px;
+  color: white;
+}
+
+.columna-izquierda {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.marca {
+  font-family: "Lovers Quarrel", cursive;
+  font-size: 100px;
+  margin: 0;
+  color: white;
+}
+
+.divisor {
+  width: 2px;
+  height: 120px;
+  background-color: white;
+  margin: 0 30px;
+}
+
+.columna-derecha {
+  flex: 3;
+}
+
+.columna-derecha p {
+  font-size: 30px;
+  text-align: center;
+}
+
+/* Contact info lines */
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 12px 0;
+  font-size: 1.3rem;
+}
